@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=VT323&display=swap");
+
+* {
+    font-family: "VT323", "VT323 Fallback", ui-monospace, monospace;
+}
+
+p, input, button {
+    font-size: large;
+}
+
+button, input[type="text"] {
+    padding: 10px;
+    border: 10px;
+}

@@ -1,0 +1,29 @@
+.gradient {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 128px;
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #ffffff 30%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  pointer-events: none;
+  z-index: 10; /* sits above covered tags */
+}
+
+.hud {
+  position: fixed;
+  top: 60px;
+  right: 10px;
+  z-index: 20;
+}
+
+.hud p {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.1;
+  white-space: nowrap;
+}
